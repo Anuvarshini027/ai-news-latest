@@ -1,0 +1,39 @@
+name: AI news
+
+on:
+  schedule:
+    - cron: "30 5 * * *"    # 11:00 IST (Morning)
+    - cron: "30 14 * * *"   # 20:00 IST (Evening)
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Which edition to build"
+        type: choice
+        options: [auto, Morning, Evening]
+        default: auto
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build news page
+        env:
+          EDITION: ${{ github.event.inputs.edition }}
+        run: python scripts/build_news.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "ai-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Update AI news"
+          git push
