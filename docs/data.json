@@ -1,5 +1,89 @@
 {
-  "morning": null,
+  "morning": {
+    "updated": "16 Dec 2026, 12:35 IST",
+    "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "Gemini’s computer use is now free on Mac",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "The New York Times reaches AI licensing deal with Google",
+        "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "AI is getting smarter — and better at hiding what it’s up to",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "Muse AI now has a Windows app",
+        "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI taught robots to think. Now they need to learn to move.",
+        "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "We might be easier to clone than we think",
+        "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Why dim software factories are the way forward",
+        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "A more helpful creative agent in Google Flow",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "How scientists really use AI, according to new data",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "3 things we learned from 60 million AI interactions",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+      }
+    ]
+  },
   "evening": {
     "updated": "15 Dec 2026, 19:42 IST",
     "stories": [
