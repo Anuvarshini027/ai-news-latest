@@ -85,47 +85,62 @@
     ]
   },
   "evening": {
-    "updated": "15 Dec 2026, 19:42 IST",
+    "updated": "16 Dec 2026, 21:41 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-        "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+        "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Claude now lets you create widgets on iOS and Android",
-        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+        "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-        "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-        "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
       },
       {
         "source": "The Verge AI",
-        "title": "In 2026, AI entertainment was still too sloppy for its own good",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
+        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
       },
       {
         "source": "The Verge AI",
-        "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-        "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
+        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
       },
       {
         "source": "The Verge AI",
-        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
       },
       {
         "source": "The Verge AI",
-        "title": "Apple’s iOS 27.3 update expands Siri AI",
-        "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        "title": "AI shopping is glitchy, messy, and maybe great for business",
+        "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Bots have taken over the internet. The data confirms it",
+        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Modernizing enterprise infrastructure for AI",
+        "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Making data security an advantage in the AI era",
+        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
       },
       {
         "source": "MIT Technology Review",
@@ -133,39 +148,24 @@
         "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
       },
       {
-        "source": "MIT Technology Review",
-        "title": "We might be easier to clone than we think",
-        "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-      },
-      {
-        "source": "MIT Technology Review",
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
-      },
-      {
-        "source": "MIT Technology Review",
-        "title": "Why dim software factories are the way forward",
-        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        "source": "Google AI Blog",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       },
       {
         "source": "Google AI Blog",
-        "title": "3 things we learned from 60 million AI interactions",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+        "title": "A more helpful creative agent in Google Flow",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
       },
       {
         "source": "Google AI Blog",
-        "title": "New updates to SynthID Detector",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
       },
       {
         "source": "Google AI Blog",
-        "title": "Playground is expanding to more countries and languages around the world.",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "Search Live adds new visual responses for your voice conversations.",
-        "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+        "title": "How scientists really use AI, according to new data",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
       }
     ]
   }
