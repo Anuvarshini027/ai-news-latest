@@ -1,46 +1,51 @@
 {
   "morning": {
-    "updated": "17 Dec 2026, 03:46 IST",
+    "updated": "18 Dec 2026, 00:41 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "Google launches Titanium, its first dedicated frontier cyber model",
-        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        "title": "Mistral takes aim at China’s open AI dominance with two new models",
+        "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "State AGs say they don’t need new laws to rein in frontier AI",
-        "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        "title": "Lovable now lets you vibe-code native iOS and Android apps",
+        "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+        "title": "Meta’s Muse wants to be the voice of your app",
+        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Muse arrives on Meta AI glasses in the US",
-        "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        "title": "Claude will now let you trigger tasks and write emails by voice",
+        "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
       },
       {
         "source": "The Verge AI",
-        "title": "You can talk to Muse on Meta’s AI smart glasses now",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
       },
       {
         "source": "The Verge AI",
-        "title": "Google scraps plan to force schools to allow AI summaries to use search",
-        "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
       },
       {
         "source": "The Verge AI",
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
       },
       {
         "source": "The Verge AI",
-        "title": "Photoshop and Lightroom will let you disable generative AI",
-        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "These 10 charts show what changed in AI in 2026",
+        "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
       },
       {
         "source": "MIT Technology Review",
@@ -58,29 +63,24 @@
         "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
       },
       {
-        "source": "MIT Technology Review",
-        "title": "AI taught robots to think. Now they need to learn to move.",
-        "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+        "source": "Google AI Blog",
+        "title": "Introducing EmbeddingGemma for Biomedicine",
+        "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "What artists taught us about creative tools in 2026",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
       },
       {
         "source": "Google AI Blog",
         "title": "Advancing frontier cyber defense with Gemini Titanium",
         "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "A more helpful creative agent in Google Flow",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "How scientists really use AI, according to new data",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
       }
     ]
   },
