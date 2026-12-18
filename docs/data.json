@@ -85,47 +85,47 @@
     ]
   },
   "evening": {
-    "updated": "17 Dec 2026, 17:19 IST",
+    "updated": "18 Dec 2026, 16:59 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "How Higgsfield built a fast-growing business around AI video",
-        "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-        "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Google launches Titanium, its first dedicated frontier cyber model",
-        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
       },
       {
         "source": "The Verge AI",
-        "title": "You can talk to Muse on Meta’s AI smart glasses now",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
       },
       {
         "source": "The Verge AI",
-        "title": "Google scraps plan to force schools to allow AI summaries to use search",
-        "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
       },
       {
         "source": "The Verge AI",
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
       },
       {
         "source": "The Verge AI",
-        "title": "Photoshop and Lightroom will let you disable generative AI",
-        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
       },
       {
         "source": "MIT Technology Review",
@@ -149,23 +149,23 @@
       },
       {
         "source": "Google AI Blog",
+        "title": "Introducing EmbeddingGemma for Biomedicine",
+        "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "What artists taught us about creative tools in 2026",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+      },
+      {
+        "source": "Google AI Blog",
         "title": "Advancing frontier cyber defense with Gemini Titanium",
         "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "A more helpful creative agent in Google Flow",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "How scientists really use AI, according to new data",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
       }
     ]
   }
