@@ -85,47 +85,47 @@
     ]
   },
   "evening": {
-    "updated": "18 Dec 2026, 16:59 IST",
+    "updated": "19 Dec 2026, 16:25 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-        "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Mercor acknowledges customers paused projects after security incident",
-        "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
       },
       {
         "source": "The Verge AI",
         "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
-        "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "You can use Claude to dictate text in other apps and websites now",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
       },
       {
         "source": "MIT Technology Review",
@@ -149,6 +149,11 @@
       },
       {
         "source": "Google AI Blog",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      {
+        "source": "Google AI Blog",
         "title": "Introducing EmbeddingGemma for Biomedicine",
         "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
       },
@@ -161,11 +166,6 @@
         "source": "Google AI Blog",
         "title": "What artists taught us about creative tools in 2026",
         "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "Advancing frontier cyber defense with Gemini Titanium",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       }
     ]
   }
