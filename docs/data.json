@@ -1,46 +1,51 @@
 {
   "morning": {
-    "updated": "22 Dec 2026, 03:40 IST",
+    "updated": "23 Dec 2026, 01:58 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+        "title": "Are we in the middle of the next crypto war?",
+        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
       },
       {
         "source": "The Verge AI",
-        "title": "Anthropic debuts new models with controversial restrictions on AI research",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
       },
       {
         "source": "The Verge AI",
-        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-        "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
       },
       {
         "source": "The Verge AI",
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        "title": "Meta Muses can now talk to each other",
+        "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
       },
       {
         "source": "The Verge AI",
-        "title": "When we look at AI all we see is ourselves",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI in science: 5 existential questions, answered",
+        "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
       },
       {
         "source": "MIT Technology Review",
@@ -56,11 +61,6 @@
         "source": "MIT Technology Review",
         "title": "Bots have taken over the internet. The data confirms it",
         "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
-      },
-      {
-        "source": "MIT Technology Review",
-        "title": "Modernizing enterprise infrastructure for AI",
-        "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
       },
       {
         "source": "Google AI Blog",
