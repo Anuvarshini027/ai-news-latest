@@ -85,47 +85,57 @@
     ]
   },
   "evening": {
-    "updated": "21 Dec 2026, 18:52 IST",
+    "updated": "22 Dec 2026, 18:22 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "‘Dune’ director says ‘there’s no AI in the film’",
-        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "US Senate passes new chip export controls",
-        "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
       },
       {
         "source": "The Verge AI",
-        "title": "When we look at AI all we see is ourselves",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+        "title": "Meta Muses can now talk to each other",
+        "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
       },
       {
         "source": "The Verge AI",
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
       },
       {
         "source": "The Verge AI",
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
       },
       {
         "source": "The Verge AI",
-        "title": "The year AI got better, and the backlash got worse",
-        "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "AI in science: 5 existential questions, answered",
+        "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
       },
       {
         "source": "MIT Technology Review",
@@ -138,14 +148,9 @@
         "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
       },
       {
-        "source": "MIT Technology Review",
-        "title": "Modernizing enterprise infrastructure for AI",
-        "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
-      },
-      {
-        "source": "MIT Technology Review",
-        "title": "Making data security an advantage in the AI era",
-        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+        "source": "Google AI Blog",
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
       },
       {
         "source": "Google AI Blog",
@@ -161,11 +166,6 @@
         "source": "Google AI Blog",
         "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
         "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "What artists taught us about creative tools in 2026",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
       }
     ]
   }
