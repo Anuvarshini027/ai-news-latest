@@ -1,46 +1,56 @@
 {
   "morning": {
-    "updated": "23 Dec 2026, 01:58 IST",
+    "updated": "24 Dec 2026, 01:33 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Are we in the middle of the next crypto war?",
-        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+        "title": "AI agents are asking questions about their consciousness",
+        "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
       },
       {
         "source": "The Verge AI",
-        "title": "Mathematicians challenge OpenAI to show its receipts",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
       },
       {
         "source": "The Verge AI",
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        "title": "Claude is refusing to do a ton of math now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
       },
       {
         "source": "The Verge AI",
-        "title": "Meta Muses can now talk to each other",
-        "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        "title": "Friend’s AI pendant is now $999 per month",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
       },
       {
         "source": "The Verge AI",
-        "title": "Nvidia scandal propels Congress to crack down on chip exports",
-        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        "title": "Meta is glasslighting me on smart glasses privacy",
+        "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "See the data behind our investigation of deaths at the border",
+        "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+      },
+      {
+        "source": "MIT Technology Review",
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
       },
       {
         "source": "MIT Technology Review",
@@ -51,16 +61,6 @@
         "source": "MIT Technology Review",
         "title": "Why biologists sense an AI reckoning ahead",
         "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-      },
-      {
-        "source": "MIT Technology Review",
-        "title": "These 10 charts show what changed in AI in 2026",
-        "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-      },
-      {
-        "source": "MIT Technology Review",
-        "title": "Bots have taken over the internet. The data confirms it",
-        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
       },
       {
         "source": "Google AI Blog",
