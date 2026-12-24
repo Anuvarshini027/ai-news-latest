@@ -1,46 +1,51 @@
 {
   "morning": {
-    "updated": "24 Dec 2026, 01:33 IST",
+    "updated": "25 Dec 2026, 01:35 IST",
     "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "Why tech made us feel insane this year",
+        "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
       {
         "source": "TechCrunch AI",
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
       },
       {
-        "source": "TechCrunch AI",
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-      },
-      {
-        "source": "TechCrunch AI",
-        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-        "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-      },
-      {
-        "source": "TechCrunch AI",
-        "title": "AI agents are asking questions about their consciousness",
-        "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+        "source": "The Verge AI",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
       },
       {
         "source": "The Verge AI",
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
       },
       {
         "source": "The Verge AI",
-        "title": "Claude is refusing to do a ton of math now",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+        "title": "The night sky is not your server farm",
+        "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
       },
       {
         "source": "The Verge AI",
-        "title": "Friend’s AI pendant is now $999 per month",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
       },
       {
-        "source": "The Verge AI",
-        "title": "Meta is glasslighting me on smart glasses privacy",
-        "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+        "source": "MIT Technology Review",
+        "title": "AI is giving people an extreme case of future shock",
+        "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
       },
       {
         "source": "MIT Technology Review",
@@ -56,11 +61,6 @@
         "source": "MIT Technology Review",
         "title": "AI in science: 5 existential questions, answered",
         "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
-      },
-      {
-        "source": "MIT Technology Review",
-        "title": "Why biologists sense an AI reckoning ahead",
-        "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
       },
       {
         "source": "Google AI Blog",
