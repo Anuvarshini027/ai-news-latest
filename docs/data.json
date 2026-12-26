@@ -85,8 +85,13 @@
     ]
   },
   "evening": {
-    "updated": "25 Dec 2026, 17:57 IST",
+    "updated": "26 Dec 2026, 17:19 IST",
     "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      },
       {
         "source": "TechCrunch AI",
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -101,11 +106,6 @@
         "source": "TechCrunch AI",
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
         "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-      },
-      {
-        "source": "TechCrunch AI",
-        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
       },
       {
         "source": "The Verge AI",
