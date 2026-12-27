@@ -85,8 +85,18 @@
     ]
   },
   "evening": {
-    "updated": "26 Dec 2026, 17:19 IST",
+    "updated": "27 Dec 2026, 17:26 IST",
     "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
       {
         "source": "TechCrunch AI",
         "title": "2026 was the year AI pace-quitting became a thing",
@@ -96,16 +106,6 @@
         "source": "TechCrunch AI",
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
         "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-      },
-      {
-        "source": "TechCrunch AI",
-        "title": "Why tech made us feel insane this year",
-        "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-      },
-      {
-        "source": "TechCrunch AI",
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
       },
       {
         "source": "The Verge AI",
