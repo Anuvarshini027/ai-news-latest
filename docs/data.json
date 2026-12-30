@@ -85,47 +85,47 @@
     ]
   },
   "evening": {
-    "updated": "29 Dec 2026, 19:18 IST",
+    "updated": "30 Dec 2026, 18:30 IST",
     "stories": [
       {
         "source": "TechCrunch AI",
-        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-        "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Can a word-guessing game keep AI under control?",
-        "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
       },
       {
         "source": "TechCrunch AI",
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
       },
       {
         "source": "The Verge AI",
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+        "title": "The year AI hacked it all",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
       },
       {
         "source": "The Verge AI",
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
       },
       {
         "source": "The Verge AI",
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
       },
       {
         "source": "The Verge AI",
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        "title": "PlayStation has been training AI on your personal data for months",
+        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
       },
       {
         "source": "MIT Technology Review",
@@ -149,6 +149,16 @@
       },
       {
         "source": "Google AI Blog",
+        "title": "60 of our biggest announcements in 2026",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+      },
+      {
+        "source": "Google AI Blog",
+        "title": "The latest AI news we announced in December 2026",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+      },
+      {
+        "source": "Google AI Blog",
         "title": "6 ways to stick to your 2027 resolutions with Search",
         "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
       },
@@ -156,16 +166,6 @@
         "source": "Google AI Blog",
         "title": "70 of our most helpful tips and prompts of 2026",
         "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-      },
-      {
-        "source": "Google AI Blog",
-        "title": "Introducing EmbeddingGemma for Biomedicine",
-        "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
       }
     ]
   }
