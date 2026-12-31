@@ -85,8 +85,13 @@
     ]
   },
   "evening": {
-    "updated": "30 Dec 2026, 18:30 IST",
+    "updated": "31 Dec 2026, 18:50 IST",
     "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+      },
       {
         "source": "TechCrunch AI",
         "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -103,29 +108,24 @@
         "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
       },
       {
-        "source": "TechCrunch AI",
-        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        "source": "The Verge AI",
+        "title": "2026’s biggest power play",
+        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
       },
       {
         "source": "The Verge AI",
         "title": "The year AI hacked it all",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "PlayStation has been training AI on your personal data for months",
-        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
       },
       {
         "source": "MIT Technology Review",
