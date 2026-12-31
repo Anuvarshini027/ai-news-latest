@@ -1,7 +1,17 @@
 {
   "morning": {
-    "updated": "31 Dec 2026, 02:20 IST",
+    "updated": "01 Jan 2027, 02:28 IST",
     "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "AI is coming up with math that even experts find strange",
+        "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      },
       {
         "source": "TechCrunch AI",
         "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -13,14 +23,9 @@
         "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
       },
       {
-        "source": "TechCrunch AI",
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
-      },
-      {
-        "source": "TechCrunch AI",
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        "source": "The Verge AI",
+        "title": "2026’s biggest power play",
+        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
       },
       {
         "source": "The Verge AI",
@@ -36,11 +41,6 @@
         "source": "The Verge AI",
         "title": "The year AI hacked it all",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
       },
       {
         "source": "MIT Technology Review",
