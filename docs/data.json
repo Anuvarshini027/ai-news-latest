@@ -85,8 +85,18 @@
     ]
   },
   "evening": {
-    "updated": "31 Dec 2026, 18:50 IST",
+    "updated": "01 Jan 2027, 19:21 IST",
     "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "AI is coming up with math that even experts find strange",
+        "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      {
+        "source": "TechCrunch AI",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      },
       {
         "source": "TechCrunch AI",
         "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -98,14 +108,9 @@
         "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
       },
       {
-        "source": "TechCrunch AI",
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
-      },
-      {
-        "source": "TechCrunch AI",
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        "source": "The Verge AI",
+        "title": "Meet the new tech laws of 2027",
+        "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
       },
       {
         "source": "The Verge AI",
@@ -121,11 +126,6 @@
         "source": "The Verge AI",
         "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "The year AI hacked it all",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
       },
       {
         "source": "MIT Technology Review",
