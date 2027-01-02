@@ -85,8 +85,13 @@
     ]
   },
   "evening": {
-    "updated": "01 Jan 2027, 19:21 IST",
+    "updated": "02 Jan 2027, 17:59 IST",
     "stories": [
+      {
+        "source": "TechCrunch AI",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+      },
       {
         "source": "TechCrunch AI",
         "title": "AI is coming up with math that even experts find strange",
@@ -103,9 +108,14 @@
         "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
       },
       {
-        "source": "TechCrunch AI",
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        "source": "The Verge AI",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      {
+        "source": "The Verge AI",
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
       },
       {
         "source": "The Verge AI",
@@ -116,16 +126,6 @@
         "source": "The Verge AI",
         "title": "2026’s biggest power play",
         "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-      },
-      {
-        "source": "The Verge AI",
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
       },
       {
         "source": "MIT Technology Review",
